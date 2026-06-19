@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Multi-currency budget app icon">
+  <defs>
+    <linearGradient id="bg" x1="86" y1="70" x2="426" y2="442" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1d4ed8"/>
+      <stop offset="0.52" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#0f9f6e"/>
+    </linearGradient>
+    <linearGradient id="card" x1="142" y1="112" x2="380" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#eef6ff"/>
+    </linearGradient>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="20" stdDeviation="18" flood-color="#10203f" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="390" cy="122" r="52" fill="#fef3c7" opacity="0.96"/>
+  <circle cx="111" cy="390" r="45" fill="#dcfce7" opacity="0.9"/>
+  <rect x="122" y="102" width="268" height="322" rx="42" fill="url(#card)" filter="url(#shadow)"/>
+  <rect x="166" y="154" width="180" height="28" rx="14" fill="#c7d2fe"/>
+  <rect x="166" y="214" width="180" height="20" rx="10" fill="#dbeafe"/>
+  <rect x="166" y="254" width="134" height="20" rx="10" fill="#dbeafe"/>
+  <rect x="166" y="294" width="160" height="20" rx="10" fill="#dbeafe"/>
+  <path d="M164 355h184" stroke="#1d4ed8" stroke-width="22" stroke-linecap="round"/>
+  <path d="M220 355c18-50 54-50 72 0" fill="none" stroke="#0f9f6e" stroke-width="22" stroke-linecap="round"/>
+  <g fill="#172033" font-family="Arial, sans-serif" font-weight="800">
+    <text x="176" y="190" font-size="58">$</text>
+    <text x="246" y="190" font-size="54">¥</text>
+    <text x="306" y="190" font-size="50">€</text>
+  </g>
+</svg>
